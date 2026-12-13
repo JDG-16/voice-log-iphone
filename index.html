@@ -84,6 +84,13 @@
   nav.tabs button .icon { font-size: 20px; line-height: 1; }
   nav.tabs button.active { color: var(--blue); }
 
+  /* Phones: lift the tab icons/labels above the floating "Powered by Netlify"
+     badge (bottom-right). The white bar still runs to the screen edge. */
+  @media (max-width: 699px) {
+    nav.tabs { padding-bottom: calc(env(safe-area-inset-bottom) + 30px); }
+    body { padding-bottom: calc(102px + env(safe-area-inset-bottom)); }
+  }
+
   @media (min-width: 700px) {
     body { padding-bottom: 24px; }
     nav.tabs {
